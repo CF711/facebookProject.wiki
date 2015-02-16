@@ -14,8 +14,8 @@ We are team *Her Majesty the Bean*. Our project is called *The Nose Book*.
 
 ## our meeting schedule
 
-Tuesdays: 3:30 pm to 5 pm *(Robert cannot attend)*
-Thursday: 3:30 pm to 5 pm
+Tuesdays: 3:30 pm to 5 pm *(Robert cannot attend)*  
+Thursday: 3:30 pm to 5 pm  
 Sunday: 3 pm to 4 pm
 
 Each meeting is tentative until it is explicitly announced.
