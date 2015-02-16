@@ -1,5 +1,3 @@
-# general information
-
 ## our project
 
 We are team *Her Majesty the Bean*. Our project is called *The Nose Book*.
