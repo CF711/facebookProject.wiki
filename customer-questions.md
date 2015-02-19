@@ -1,0 +1,1 @@
+* stock position tracker or virtual stock trading?
