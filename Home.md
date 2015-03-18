@@ -4,8 +4,8 @@ We are team *Her Majesty the Bean*. Our project is called *The Nose Book*.
 
 ## our team
 
-| name | specialties | email address |
-|------|------|------|
+| name | specialties | email address | calendar email |
+|------|------|------|------|
 | Chris Farrell | project management, front end | cxf1897@rit.edu |
 | Robert Gilmore | issue tracking, front end, "artsy stuff" | rwg2774@rit.edu |
 | Matt Metcalf | documentation, back end | mrm9084@rit.edu |
